@@ -1,12 +1,21 @@
 {
   "name": "pac-assignment-ost",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Git and GitHub Assignment Project",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "test": "echo \"No test specified\" && exit 0"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  "keywords": [
+    "git",
+    "github",
+    "assignment",
+    "nodejs"
+  ],
+  "author": "Darshan Bhanderi",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
